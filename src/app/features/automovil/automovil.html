@@ -1,0 +1,57 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="card shadow-lg">
+        <div class="card-header bg-primary text-white">
+          <h4 class="mb-0">Formulario de Automóvil</h4>
+        </div>
+        <div class="card-body p-4">
+          <form>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="marca" class="form-label">Marca</label>
+                <input type="text" class="form-control" [(ngModel)]="automovil.marca" id="marca" placeholder="Ej: Toyota">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="modelo" class="form-label">Modelo</label>
+                <input type="text" class="form-control" [(ngModel)]="automovil.modelo" id="modelo" placeholder="Ej: Camry">
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="ano" class="form-label">Año</label>
+                <input type="number" class="form-control" [(ngModel)]="automovil.año" id="ano" placeholder="2024">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="color" class="form-label">Color</label>
+                <input type="text" class="form-control" [(ngModel)]="automovil.color" id="color" placeholder="Ej: Rojo">
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="descripcion" class="form-label">Descripción</label>
+              <textarea class="form-control" [(ngModel)]="automovil.descripcion" id="descripcion" rows="3" placeholder="Descripción del vehículo..."></textarea>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="precio" class="form-label">Precio</label>
+                <input type="number" class="form-control" [(ngModel)]="automovil.precio" id="precio" placeholder="0.00" step="0.01">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="kilometraje" class="form-label">Kilometraje</label>
+                <input type="number" class="form-control" [(ngModel)]="automovil.kilometraje" id="kilometraje" placeholder="0">
+              </div>
+            </div>
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+              <button type="reset" class="btn btn-secondary">Limpiar</button>
+              <button type="submit" class="btn btn-primary" (click)="registrarAutomovil()">Guardar Automóvil</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
